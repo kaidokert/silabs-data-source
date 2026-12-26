@@ -30,5 +30,5 @@ url = "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlat
 
 [[family]]
 name = "EFM32PG26"
-version = "2025.12.1"
-url = "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG26_DFP.2025.12.1.pack"
+version = "2026.6.2"
+url = "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG26_DFP.2026.6.2.pack"
